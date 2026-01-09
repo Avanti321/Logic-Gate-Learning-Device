@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logic Gate Learning Device</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Logic Gate Learning Device</h1>
+
+    <div class="inputs">
+        <div class="input-box">
+            <p>Input A</p>
+            <button id="a" onclick="toggleA()">0</button>
+        </div>
+
+        <div class="input-box">
+            <p>Input B</p>
+            <button id="b" onclick="toggleB()">1</button>
+        </div>
+    </div>
+
+
+    <select id="gate" onclick="calculator()">
+        <option value="AND">AND</option>
+        <option value="NAND">NAND</option>
+        <option value="NOR">NOR</option>
+        <option value="OR">OR</option>
+        <option value="XOR">XOR</option>
+        <option value="NOT">NOT</option>
+    </select>
+
+    <br>
+
+
+    <div id="bulb"></div>
+    <p class="output">Output:<span id="out">0</span></p>
+    </div>
+
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
